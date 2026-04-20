@@ -1,0 +1,39 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+
+.venv
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+__pycache__/
+
+# E2E demo: generated WAV for Chromium fake microphone
+/scripts/demo-cache/
+
+# E2E attach: isolated Chrome profile (CDP + fake mic demo)
+/scripts/chrome-cdp-profile/
+
+/genkit-server/node_modules/
